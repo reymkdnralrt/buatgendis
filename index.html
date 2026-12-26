@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f1eadc">
+    <meta name="description" content="Sebuah toko bunga kecil, dibuat khusus buat Gendis.">
+    <title>a little bouquet for Gendis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="petal-field" aria-hidden="true"></div>
+    <header class="site-header">
+      <span class="header-note">A GIFT FOR GENDIS <i>·</i> REYHAN, 2026</span>
+      <nav class="step-nav" aria-label="Langkah pengalaman bunga">
+        <ol>
+          <li data-step="welcome" aria-current="step"><span>01</span><span class="step-name">masuk</span></li>
+          <li data-step="studio"><span>02</span><span class="step-name">merangkai</span></li>
+          <li data-step="reveal"><span>03</span><span class="step-name">buketmu</span></li>
+          <li data-step="letter"><span>04</span><span class="step-name">surat</span></li>
+        </ol>
+      </nav>
+    </header>
+
+    <main>
+      <section id="welcome" class="screen welcome-screen is-active" aria-labelledby="welcome-title">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span></span> A SMALL FLOWER STORY <span></span></p>
+          <h1 id="welcome-title">a little something,<br><em>just for you endis.</em></h1>
+          <p class="welcome-description">hari ini, kamu boleh jadi florist nya.<br>pilih bunga yang kamu suka dan rangkai buket versimu sendiri.</p>
+          <button class="button button-primary" type="button" data-go="studio">mulai merangkai <span aria-hidden="true">♡</span></button>
+          <p class="tiny-note">sebuah toko bunga kecil, dibuat khusus buat Gendis.</p>
+        </div>
+        <figure class="welcome-art" aria-label="Ilustrasi botani buket bunga">
+          <span class="plate-note">PLATE NO. 19 <i>·</i> FIELD NOTES</span>
+          <svg class="welcome-bouquet" viewBox="0 0 360 390" role="img" aria-label="Buket bunga warna lembut">
+            <path class="engraving-stem" d="M182 355C176 293 151 226 112 172C101 157 91 146 79 137M182 355C186 276 201 212 235 151C247 130 260 111 278 91M182 355C171 283 177 228 181 170C183 145 185 122 184 97M181 310C213 280 250 257 288 249M178 286C147 265 117 249 84 247"/>
+            <path class="engraving-leaf" d="M146 270c-22-29-44-31-60-23 13 24 34 35 60 23Zm48 8c25-28 48-31 63-24-14 24-36 35-63 24Zm-26-54c-22-22-42-24-56-16 13 19 31 27 56 16Zm38-37c24-22 44-23 57-13-15 19-33 25-57 13Z"/>
+            <path class="engraving-leaf-vein" d="M146 270l-48-22m96 30 49-25m-123-51 49 14m16-51 49-17"/>
+            <g class="engraving-bloom rose-bloom">
+              <path d="M79 137c-23-1-30-19-17-31 11-10 27-4 30 8 12-16 30-10 31 4 2 15-14 23-25 16-2 17-22 22-31 10-6-8-2-19 12-26Z"/>
+              <path d="M79 137c-2-13 12-21 22-13 7 6 3 16-6 19m-14-6c8-1 13 5 10 12m14-25c-8 2-10 9-6 14"/>
+            </g>
+            <g class="engraving-bloom tulip-bloom">
+              <path d="M184 97c-20-19-8-39 5-30 6 4 8 12 9 20 9-19 27-12 21 5-3 10-12 17-22 22-10-4-18-8-22-17-6-13 1-24 9-19Z"/>
+              <path d="M184 97c4-7 11-8 16-5 5 3 6 8 6 14m-25-20c5 7 9 14 12 24"/>
+            </g>
+            <g class="engraving-bloom daisy-bloom">
+              <path d="M278 91c-9-13-3-25 5-23 7 2 8 11 5 19 12-11 24-5 19 3-4 7-12 9-20 8 14 6 13 18 5 18-7 0-13-8-14-16-2 13-13 19-17 12-4-7 1-15 10-20-13 1-19-7-13-13 5-5 14-1 20 5-7-11-3-20 4-19 7 1 9 11 6 20"/>
+              <circle cx="278" cy="91" r="7"/>
+            </g>
+            <g class="engraving-bloom tiny-bloom"><circle cx="84" cy="247" r="8"/><path d="M84 232c-6-9 2-14 5-4 6-9 13-4 7 2 11-2 11 6 2 8 6 8-1 12-5 3-7 7-13 1-5-5-10 0-10-8-1-7-4-8 2-13 5-3"/></g>
+            <path class="paper-wrap-drawing" d="m105 202 75 157 79-158c-48 21-105 24-154 1Z"/>
+            <path class="paper-wrap-fold" d="m105 202 75 157-28-145m107-13-79 158 54-147"/>
+            <path class="ribbon-drawing" d="M170 314c-25-16-32 1-13 12l23 13 4-17m14-5c24-16 32 1 12 12l-23 13-4-17m-3-8c-5-10 8-14 13-5 9-11 19 0 7 9l-10 9-10-8"/>
+          </svg>
+          <p class="art-caption">flowers chosen by you, <em>for you.</em></p>
+          <figcaption class="plate-caption">from the little garden <i>·</i> late spring</figcaption>
+        </figure>
+      </section>
+
+      <section id="studio" class="screen studio-screen" aria-labelledby="studio-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">STEP 02 <i>·</i> YOUR FLOWER SHOP</p>
+          <h2 id="studio-title">let's make something <em>lovely.</em></h2>
+          <p>pilih bunga dan warnanya, lalu tambahkan ke buket. setelah itu, pilih bungkus & pita.</p>
+        </div>
+        <div class="studio-layout">
+          <div class="studio-controls">
+            <div class="control-section">
+              <div class="section-label"><span>01</span><h3>pilih bungamu</h3></div>
+              <div id="flower-grid" class="flower-grid" aria-label="Pilihan bunga"></div>
+              <div class="flower-picker">
+                <label for="flower-color">warna bunga</label>
+                <select id="flower-color" aria-label="Pilih warna bunga"></select>
+                <button id="add-flower" class="button button-small" type="button"><span aria-hidden="true">＋</span> tambah bunga</button>
+              </div>
+              <p id="selection-note" class="selection-note" aria-live="polite">pilih satu bunga untuk mulai.</p>
+            </div>
+            <div class="control-section">
+              <div class="section-label"><span>02</span><h3>bungkus & pita</h3></div>
+              <p class="choice-label">wrapping paper</p>
+              <div id="wrap-options" class="swatch-row" role="group" aria-label="Pilih kertas pembungkus"></div>
+              <p class="choice-label ribbon-label">ribbon</p>
+              <div id="ribbon-options" class="swatch-row" role="group" aria-label="Pilih pita"></div>
+            </div>
+          </div>
+          <aside class="preview-card" aria-label="Live preview buket">
+            <div class="preview-topline"><span>YOUR BOUQUET</span><span class="live-dot">● LIVE</span></div>
+            <div class="bouquet-stage">
+              <span class="stage-spark stage-spark-a">✦</span><span class="stage-spark stage-spark-b">✳</span>
+              <svg id="bouquet-preview" class="bouquet-svg" viewBox="0 0 400 430" role="img" aria-label="Buketmu akan tampil di sini"></svg>
+              <p id="empty-hint" class="empty-hint">buketmu mulai dari satu bunga kecil ♡</p>
+            </div>
+            <div class="preview-footer">
+              <span><strong id="flower-count">0</strong> stems in your bouquet</span>
+              <button id="reset-bouquet" class="text-button" type="button">mulai lagi</button>
+            </div>
+            <div id="selected-flowers" class="selected-flowers" aria-label="Bunga dalam buket"></div>
+          </aside>
+        </div>
+        <div class="studio-actions">
+          <button class="button button-primary" id="finish-bouquet" type="button" disabled>selesai merangkai <span aria-hidden="true">♡</span></button>
+          <p>no wrong choices, just flowers you love.</p>
+        </div>
+      </section>
+
+      <section id="reveal" class="screen reveal-screen" aria-labelledby="reveal-title" hidden>
+        <div class="reveal-copy">
+          <p class="eyebrow">STEP 03 <i>·</i> MADE BY YOU, WITH LOVE</p>
+          <h2 id="reveal-title">lihat apa yang berhasil<br>kamu buat <em>ndis.</em></h2>
+          <p>ternyata selera bungamu secantik itu.</p>
+        </div>
+        <div class="reveal-bouquet-wrap">
+          <div class="reveal-halo"></div>
+          <svg id="reveal-bouquet" class="bouquet-svg reveal-bouquet" viewBox="0 0 400 430" role="img" aria-label="Buket bunga pilihanmu"></svg>
+          <span class="reveal-spark reveal-spark-a">✦</span><span class="reveal-spark reveal-spark-b">✳</span>
+        </div>
+        <p class="reveal-caption">one by one, chosen by you.</p>
+        <button id="open-letter" class="button button-primary" type="button">ada sesuatu buat kamu ndis... <span aria-hidden="true">→</span></button>
+      </section>
+
+      <section id="letter" class="screen letter-screen" aria-labelledby="letter-title" hidden>
+        <div class="letter-card">
+          <div class="letter-decoration" aria-hidden="true">
+            <svg viewBox="0 0 80 110"><path d="M42 109 C38 76 42 39 36 7 M40 71 C22 59 12 61 8 64 C16 76 27 80 40 77 M39 49 C52 33 65 34 71 38 C65 50 54 56 40 56" fill="none" stroke="#8d9b83" stroke-width="2"/><path d="M36 8 C18 10 18 27 35 33 C32 44 48 45 51 31 C67 31 66 13 48 8 C44 2 38 3 36 8Z" fill="#dca3a1"/><circle cx="42" cy="22" r="5" fill="#b77c7c"/></svg>
+          </div>
+          <p class="letter-date">STEP 04 <i>·</i> A LITTLE NOTE FOR YOU</p>
+          <h2 id="letter-title">hey, you.</h2>
+          <div class="letter-body">
+            <p>aku cuma mau bilang, thank you for being here. thank you for existing, and for somehow becoming someone whose presence i genuinely appreciate.</p>
+            <p>kadang lucu ya, dari sekian banyak kemungkinan di dunia ini, ternyata kita bisa sampai di titik saling mengenal. i don't know if everything happens for a reason, but i'm really glad this universe let our paths cross.</p>
+            <p>semoga dunia selalu punya banyak hal baik untuk kamu. semoga hari-harimu dipenuhi hal-hal kecil yang bikin kamu bahagia, orang-orang yang tulus, dan alasan untuk terus tersenyum.</p>
+            <p>i hope this little bouquet reminds you that you deserve beautiful things, even on the most ordinary days.</p>
+            <p>dan kalau suatu saat kamu melihat bunga-bunga ini lagi, i hope you'll remember that someone once made a little corner of the internet just to make you smile.</p>
+            <p>thank you for being you. i hope you like this little something i've made for you.</p>
+          </div>
+          <div class="letter-signoff"><span>with warmth,</span><strong>reyhan <i>♡</i></strong></div>
+          <div class="letter-bottom">made with a little thought, just for gendis.</div>
+        </div>
+        <button id="back-to-bouquet" class="text-button letter-back" type="button">← lihat buketmu lagi</button>
+      </section>
+    </main>
+    <footer class="site-footer"><span>made slowly, with love</span><i>·</i><span>reyhan <b>for</b> gendis</span></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
